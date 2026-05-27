@@ -1,0 +1,13 @@
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\obj\Debug\RealEstateAccounting.csproj.AssemblyReference.cache
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\obj\Debug\RealEstateAccounting.Properties.Resources.resources
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\obj\Debug\RealEstateAccounting.csproj.GenerateResource.cache
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\obj\Debug\RealEstateAccounting.csproj.CoreCompileInputs.cache
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\bin\Debug\RealEstateAccounting.exe.config
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\bin\Debug\RealEstateAccounting.exe
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\bin\Debug\RealEstateAccounting.pdb
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\bin\Debug\System.Data.SQLite.dll
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\bin\Debug\System.Data.SQLite.xml
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\obj\Debug\RealEsta.4CD2A261.Up2Date
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\obj\Debug\RealEstateAccounting.exe
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\obj\Debug\RealEstateAccounting.pdb
+C:\Users\Skoro\OneDrive\Рабочий стол\дипломы 2026\Казаров\RealEstateAccounting\RealEstateAccounting\obj\Debug\RealEstateAccounting.exe.config
